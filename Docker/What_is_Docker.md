@@ -54,6 +54,14 @@ or
 
  The live, running instance of a Docker image. You can spin up multiple isolated containers from a single image, and each gets its own temporary writable layer while running.
 
+Continer commands:
+docker run -d --name todo-2 -p 8080:3000 todo-app -> run a container in detach mode with custom name and port binding
+docker ps -> show running container
+dokcer ps -a -> show all containers
+docker start continer_name_here -> start a container
+docker stop continer_name_here -> top a container
+dokcer rm container_name_here -> remove a container
+
 -> Docker Containers vs. Virtual Machines (VMs)
 shares the host machine os kernel | runs a full seaparate guest os and kernel
 lightweight in size | heavy
@@ -61,7 +69,7 @@ starts in seconds | takes minutes to boot an entire os
 
 ![virtual machine vs docker containers](./images/vm_vs_containers.png)
 
-4. Docker Registry: 
+1. Docker Registry: 
  a service that stores images so anyone with access can pull them. Docker Hub (docker.io) is Docker’s public registry and the default one. If you don’t name a registry, Docker uses Docker Hub.
 Other registries include GitHub Container Registry, Amazon ECR, Azure Container Registry, and Google Artifact Registry
 
@@ -87,6 +95,10 @@ The first part of a repository name is its namespace: a Docker Hub user or organ
 
 7. Volume
 Storage that lives outside the container (Your database data survives when the container is deleted)
+
+commands:
+-v  volume name : folder inside the container   for example : bookeasy-pgdata:/var/lib/postgresql/data
+docker run -d -p 3000:3000 --name todo -v todo-data:/etc/todos todo-app
 
 8. Network
 A Docker network is a virtual network that connects Docker containers and allows them to communicate with each other.
