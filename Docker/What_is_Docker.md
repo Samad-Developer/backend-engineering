@@ -73,11 +73,13 @@ A repository is one named collection of images inside a registry, usually for on
  Tag names one image inside a repository, usually a version or variant: 22, 22-slim, 1.0, latest. One image can carry several tags.
 
  Put together, those parts make an image’s full name:
-
+------------------------------------------------------------------
 Part |	In docker.io/library/node:22-slim	| If you leave it out
 ------------------------------------------------------------------
 Registry |	docker.io	 | Docker uses Docker Hub                   
+-----------------------------------------------------
 Repository |	library/node |	Required
+-------------------------------------------------------------------
 Tag	| 22-slim |	Docker uses latest
 ------------------------------------------------------------------
 
