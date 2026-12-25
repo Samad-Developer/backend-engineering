@@ -131,3 +131,8 @@ environment	Environment variables	-e
 volumes	Attach a volume	-v
 depends_on	Start this one after another	new
 healthcheck	A test that tells Docker when the service is really ready	new
+
+Two things Compose does for you:
+
+It creates a network automatically, and every service joins it. So the service name is the hostname. A service called db is reached at @db, exactly like before, and you never run docker network create.
+It creates the volumes you declare.
