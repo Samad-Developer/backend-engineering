@@ -121,4 +121,13 @@ Imagine you're developing a full-stack application using:
 - Redis (Caching)
 Normally, you would need to manage and start each container separately.
 
-Docker Compose makes this easier. You define all these services in a single file called compose.yaml, and Docker Compose manages them together.
+Docker Compose makes this easier. You define all these services in a single file called compose.yaml, and Docker Compose manages them together.3. The words in a Compose file
+Word	Meaning	Same as this flag
+services	The list of containers. Each one is a "service".	each docker run
+image	Use a ready-made image	postgres:17
+build	Build the image from a Dockerfile	docker build
+ports	Laptop port : container port	-p
+environment	Environment variables	-e
+volumes	Attach a volume	-v
+depends_on	Start this one after another	new
+healthcheck	A test that tells Docker when the service is really ready	new
