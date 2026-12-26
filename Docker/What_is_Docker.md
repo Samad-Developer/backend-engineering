@@ -69,9 +69,21 @@ starts in seconds | takes minutes to boot an entire os
 
 ![virtual machine vs docker containers](./images/vm_vs_containers.png)
 
-1. Docker Registry: 
+4. Docker Registry: 
  a service that stores images so anyone with access can pull them. Docker Hub (docker.io) is Docker’s public registry and the default one. If you don’t name a registry, Docker uses Docker Hub.
 Other registries include GitHub Container Registry, Amazon ECR, Azure Container Registry, and Google Artifact Registry
+
+The 4 commands
+Command	What it does
+______________________
+docker tag	Gives an existing image another name. It copies nothing.
+-------------------------------------------------------------------
+docker push	Uploads the image to a registry
+-------------------------------------------------------------------
+docker pull	Downloads it
+-------------------------------------------------------------------
+docker login	Signs in to a private registry
+-------------------------------------------------------------------
 
 
 5. Repository: 
