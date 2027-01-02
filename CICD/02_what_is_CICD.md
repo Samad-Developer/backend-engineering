@@ -85,18 +85,6 @@ CD starts only after CI passes, usually only on the main branch.
 
 ---
 
-## When does the pipeline run?
-
-| Event | Result |
-|---|---|
-| Push to `main` | Checks, tests, and the image is published |
-| Pull request opened or updated | Checks and tests only (no image) |
-| Push to another branch without a PR | Nothing runs |
-
-**Pull request flow:** branch → push → open PR → CI runs → fix red / merge green → merge to `main` → image is published.
-
----
-
 ## Key terms
 
 - **Pipeline / workflow:** the automated process, described in a YAML file (`.github/workflows/`).
